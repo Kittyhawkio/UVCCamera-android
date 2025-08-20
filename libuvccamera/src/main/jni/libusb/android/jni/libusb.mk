@@ -71,6 +71,6 @@ LOCAL_MODULE_TAGS := optional
 LOCAL_EXPORT_LDLIBS += -llog
 
 LOCAL_WHOLE_STATIC_LIBRARIES = libusb100_static
-
+LOCAL_LDFLAGS += "-Wl,-z,max-page-size=16384"
 LOCAL_MODULE := libusb100
 include $(BUILD_SHARED_LIBRARY)
